@@ -33,3 +33,44 @@ Unity_ARPG_DEMO_version_teaching/
 ## 素材
 
 `Assets/` 包含 `Cartoon Cat` 角色、`Adaptive Performance`、`New Terrain` 地形，以及 Plugins、Resources、Scripts、StreamingAssets、Textures。
+
+## 研究流程圖、思維圖、時間表
+
+```mermaid
+flowchart TD
+    A["安裝 Unity 2021.3.24f1"] --> B["安裝 Android Build Support 模組"]
+    B --> C["用 Unity Hub 開啟 Android_ARPGDEMO"]
+    C --> D["開啟 Game.unity 主場景"]
+    D --> E["按 Play 試玩"]
+    E --> F["以版本管理追蹤開發過程"]
+```
+
+```mermaid
+mindmap
+  root((Unity ARPG 展示專案))
+    開發目標
+      Android ARPG 展示
+      版本管理教學第一階段
+    Unity 專案
+      場景
+      腳本
+      貼圖
+      角色
+    場景
+      Game 主場景
+      SampleScene 範例場景
+    素材
+      Cartoon Cat 角色
+      Adaptive Performance
+      New Terrain 地形
+```
+
+```mermaid
+timeline
+    title ARPG 展示專案開發順序
+    階段一 : 安裝 Unity 與 Android 模組
+    階段二 : 建立 Unity 專案與場景
+    階段三 : 加入角色與地形素材
+    階段四 : 開啟主場景試玩
+    階段五 : 以版本管理追蹤開發過程
+```
